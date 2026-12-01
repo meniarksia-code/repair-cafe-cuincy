@@ -8,8 +8,8 @@ Le Repair Café, c'est avant tout des habitants qui s'entraident. Suivez-nous po
 
 ## Suivez-nous
 
-[:fontawesome-brands-instagram: Instagram](https://www.facebook.com/groups/734024094957742/){ .md-button }
-[:fontawesome-brands-facebook: Facebook](https://www.instagram.com/repair_cafe_cuincy/){ .md-button }
+[:fontawesome-brands-instagram: Instagram](https://www.instagram.com/repair_cafe_cuincy/){ .md-button }
+[:fontawesome-brands-facebook: Facebook](https://www.facebook.com/groups/734024094957742/){ .md-button }
 
 ## Le réseau Repair Café
 
