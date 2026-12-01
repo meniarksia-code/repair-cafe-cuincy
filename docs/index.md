@@ -20,8 +20,8 @@ L'entrée est libre. Venez avec votre objet en panne, nous nous occupons du rest
 <div class="how" markdown>
 
 <div class="how-photo" markdown>
-![Logo Repair Café](docs/logo-repair-cafe.jpg)
-![Des bénévoles examinent ensemble un outil électrique ouvert sur la table](docs/atelier.jpg)
+[Logo Repair Café](docs/logo-repair-cafe.jpg)
+[Des bénévoles examinent ensemble un outil électrique ouvert sur la table](docs/atelier.jpg)
 </div>
 
 <div class="how-text" markdown>
