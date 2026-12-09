@@ -8,9 +8,8 @@ theme:
   language: fr
   font:
     text: Work Sans
-  # Quand vous aurez vos images, mettez-les dans docs/assets/ puis décommentez :
-  # logo: assets/logo.png
-  # favicon: assets/logo.png
+  logo: assets/logo.png
+  favicon: assets/logo.png
   palette:
     primary: custom
     accent: custom
@@ -40,9 +39,12 @@ markdown_extensions:
 extra:
   social:
     - icon: fontawesome/brands/instagram
-      link: https://www.instagram.com/repair_cafe_cuincy/
+      link: https://www.instagram.com/   # remplacer par le lien de votre compte
+      name: Instagram
     - icon: fontawesome/brands/facebook
-      link: https://www.facebook.com/groups/734024094957742/
+      link: https://www.facebook.com/    # remplacer par le lien de votre page
+      name: Facebook
+
 copyright: Repair Café Cuincy – Atelier gratuit, animé par des bénévoles
 
 nav:
@@ -58,3 +60,4 @@ nav:
   - FAQ: faq.md
   - Contacts: contacts.md
   - À propos: a-propos.md
+
