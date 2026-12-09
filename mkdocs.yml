@@ -8,8 +8,8 @@ theme:
   language: fr
   font:
     text: Work Sans
-  logo: assets/logo.png
-  favicon: assets/logo.png
+  logo: assets/logo.jpg
+  favicon: assets/logo.jpg
   palette:
     primary: custom
     accent: custom
