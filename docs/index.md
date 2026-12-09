@@ -1,46 +1,74 @@
-# Ne jetez plus, réparons ensemble ♻️
+title: Accueil
+---
 
-Le Repair Café de Cuincy est un atelier gratuit où des bénévoles vous aident
-à réparer vos objets du quotidien.
+<div class="hero" markdown>
 
-[Prochain atelier :octicons-calendar-16:](#prochain-atelier){ .md-button .md-button--primary }
-[Nous rejoindre](rejoindre.md){ .md-button }
+# Ne jetez plus, réparons ensemble
 
-## Prochain atelier { #prochain-atelier }
+Le Repair Café de Cuincy est un atelier gratuit où des bénévoles vous aident à réparer vos objets du quotidien.
 
-!!! info "Date, horaire et lieu"
-    - **Date :** à compléter
-    - **Horaire :** à compléter
-    - **Lieu :** à compléter
-
-L'entrée est libre. Venez avec votre objet en panne, nous nous occupons du reste.
-
-## Comment ça marche ?
-
-<div class="how" markdown>
-
-<div class="how-photo" markdown>
-[Logo Repair Café](docs/logo-repair-cafe.jpg)
-[Des bénévoles examinent ensemble un outil électrique ouvert sur la table](docs/atelier.jpg)
-</div>
-
-<div class="how-text" markdown>
-
-**1. Apportez votre objet.** Petit électroménager, outil, vêtement, vélo, jouet...
-Si c'est en panne et que ça se transporte, venez le montrer.
-
-**2. On cherche la panne ensemble.** Comme sur la photo, les bénévoles ouvrent
-l'objet, regardent l'intérieur à plusieurs et vous expliquent ce qui ne va pas.
-Vous participez : c'est comme ça qu'on apprend.
-
-**3. Repartez avec un objet qui marche.** Et moins de déchets à la poubelle.
-Si la réparation n'est pas possible sur place, on vous dit pourquoi et on vous
-oriente.
+[Voir le prochain atelier](#prochain-atelier){ .md-button .md-button--primary }
+[Devenir bénévole](rejoindre.md){ .md-button }
 
 </div>
 
+<section class="atelier" id="prochain-atelier" markdown>
+
+<div class="atelier__quand" markdown>
+<span class="atelier__label">Prochain atelier</span>
+<span class="atelier__jour">2<sup>e</sup> vendredi</span>
+<span class="atelier__mois">de chaque mois</span>
 </div>
 
-<div class="how-logo" markdown>
-![Logo Repair Café](assets/logo-repair-cafe.jpg){ width="120" }
+<div class="atelier__infos" markdown>
+
+- :material-calendar-month: **Date :** à compléter
+- :material-clock-outline: **Horaires :** à compléter
+- :material-map-marker: **Lieu :** à compléter, Cuincy
+- :material-hand-coin: **Prix :** gratuit, participation libre
+
+[Comment venir](rejoindre.md){ .md-button .md-button--primary }
+
+</div>
+
+</section>
+
+## Comment ça marche
+
+<div class="grid cards" markdown>
+
+- :material-bag-personal: **Vous apportez votre objet**
+
+    Petit électroménager, vêtement, vélo, jouet, ordinateur… tant que vous pouvez le porter.
+
+- :material-wrench: **On le répare avec vous**
+
+    Un bénévole vous guide. Vous participez, vous comprenez la panne et vous apprenez.
+
+- :material-recycle: **Il repart en état de marche**
+
+    Chaque objet réparé est un objet de moins à la poubelle, et de l'argent économisé.
+
+</div>
+
+## À l'atelier
+
+<div class="galerie" markdown>
+
+<figure markdown>
+![Des bénévoles réparent des objets autour des tables de l'atelier](assets/atelier-1.jpg){ loading=lazy }
+<figcaption>Chacun s'installe à une table, loupe et outils à portée de main.</figcaption>
+</figure>
+
+<figure markdown>
+![Un bénévole démonte une tondeuse électrique pour la réparer](assets/atelier-2.jpg){ loading=lazy }
+<figcaption>Même une tondeuse trouve sa seconde vie.</figcaption>
+</figure>
+
+</div>
+
+## Besoin d'un coup de main avant de venir ?
+
+Consultez nos [tutos de réparation](tutos/index.md) pour les pannes les plus courantes, ou lisez la [FAQ](faq.md).
+
 </div>
