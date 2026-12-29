@@ -102,7 +102,7 @@ En cas d'empêchement, merci d'annuler votre créneau.
 <div class="galerie" markdown>
 
 <figure markdown>
-![Des bénévoles réparent des objets autour des tables de l'atelier](assets/atelier-1.jpg){ loading=lazy }
+![Des bénévoles réparent des objets autour des tables de l'atelier](assets/atelier.jpg){ loading=lazy }
 <figcaption>Chacun s'installe à une table, loupe et outils à portée de main.</figcaption>
 </figure>
 
