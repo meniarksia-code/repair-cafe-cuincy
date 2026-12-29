@@ -102,11 +102,11 @@ En cas d'empêchement, merci d'annuler votre créneau.
 <div class="galerie" markdown>
 
 
-![Des bénévoles réparent des objets autour des tables de l'atelier](docs/atelier.jpg){ loading=lazy }
+![Des bénévoles réparent des objets autour des tables de l'atelier](docs/atelier.jpg)
 <figcaption>Chacun s'installe à une table, loupe et outils à portée de main.</figcaption>
 
 
-![Un bénévole démonte une tondeuse électrique pour la réparer](docs/atelier-2.jpg){ loading=lazy }
+![Un bénévole démonte une tondeuse électrique pour la réparer](docs/atelier-2.jpg)
 <figcaption>Même une tondeuse trouve sa seconde vie.</figcaption>
 
 
