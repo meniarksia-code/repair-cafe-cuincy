@@ -51,6 +51,33 @@ Le Repair Café de Cuincy est un atelier gratuit où des bénévoles vous aident
 
 </div>
 
+## 🧵 Atelier couture du repair café
+
+Une retouche ou une réparation ? Réservez votre créneau
+**au plus tard 48 h avant** le repair café.
+Seuls les créneaux encore disponibles sont affichés.
+
+<iframe
+  src="COLLEZ-VOTRE-LIEN-ICI"
+  title="Réservation atelier couture"
+  width="100%"
+  height="700"
+  loading="lazy"
+  style="border:0;">
+</iframe>
+
+<p>
+  <a href="COLLEZ-VOTRE-LIEN-ICI" target="_blank" rel="noopener">
+    Le calendrier ne s'affiche pas ? Réservez ici
+  </a>
+</p>
+
+<small>
+Les informations saisies (nom, e-mail, objet à réparer) sont transmises
+via Google Agenda et servent uniquement à organiser l'atelier.
+En cas d'empêchement, merci d'annuler votre créneau.
+</small>
+
 ## À l'atelier
 
 <div class="galerie" markdown>
