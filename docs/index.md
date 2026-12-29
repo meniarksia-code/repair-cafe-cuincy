@@ -22,10 +22,33 @@ Le Repair Café de Cuincy est un atelier gratuit où des bénévoles vous aident
 
 <div class="atelier__infos" markdown>
 
-- :material-calendar-month: **Date :** à compléter
-- :material-clock-outline: **Horaires :** à compléter
-- :material-map-marker: **Lieu :** à compléter, Cuincy
+- :material-calendar-month: **Date :** <span id="prochaine-date">2ᵉ vendredi du mois</span>
+- :material-clock-outline: **Horaires :** 5h30-19H30
+- :material-map-marker: **Lieu :** Salle d'Aoust, Cuincy, 137 rue Pasteur
 - :material-hand-coin: **Prix :** gratuit, participation libre
+
+<script>
+(function () {
+  function deuxiemeVendredi(annee, mois) {
+    const premier = new Date(annee, mois, 1);
+    const decalage = (5 - premier.getDay() + 7) % 7; // 5 = vendredi
+    return new Date(annee, mois, 1 + decalage + 7);
+  }
+
+  const aujourdhui = new Date();
+  aujourdhui.setHours(0, 0, 0, 0);
+
+  let date = deuxiemeVendredi(aujourdhui.getFullYear(), aujourdhui.getMonth());
+  if (date < aujourdhui) {
+    date = deuxiemeVendredi(aujourdhui.getFullYear(), aujourdhui.getMonth() + 1);
+  }
+
+  document.getElementById("prochaine-date").textContent =
+    date.toLocaleDateString("fr-FR", {
+      weekday: "long", day: "numeric", month: "long", year: "numeric"
+    });
+})();
+</script>
 
 [Comment venir](rejoindre.md){ .md-button .md-button--primary }
 
@@ -60,11 +83,7 @@ Seuls les créneaux encore disponibles sont affichés.
   <!-- Google Calendar Appointment Scheduling begin -->
 <iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3vuqwEaEeOdU83Cq6xEPFzWTmLoZDkj-EcDdIvckJJyfx5GxgkPOhzFGSCM3WXljAhHXW-EhSs?gv=true" style="border: 0" width="100%" height="600" frameborder="0"></iframe>
 <!-- end Google Calendar Appointment Scheduling -->
-  title="Réservation atelier couture"
-  width="100%"
-  height="700"
-  loading="lazy"
-  style="border:0;">
+ 
 
 <p>
   <a href=https://calendar.app.google/4bkdM3eTcqjywmEk8 target="_blank" rel="noopener">
