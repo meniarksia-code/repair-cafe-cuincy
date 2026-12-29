@@ -23,7 +23,7 @@ Le Repair Café de Cuincy est un atelier gratuit où des bénévoles vous aident
 <div class="atelier__infos" markdown>
 
 - :material-calendar-month: **Date :** <span id="prochaine-date">2ᵉ vendredi du mois</span>
-- :material-clock-outline: **Horaires :** 5h30-19H30
+- :material-clock-outline: **Horaires :** 17h30-19H30
 - :material-map-marker: **Lieu :** Salle d'Aoust, Cuincy, 137 rue Pasteur
 - :material-hand-coin: **Prix :** gratuit, participation libre
 
